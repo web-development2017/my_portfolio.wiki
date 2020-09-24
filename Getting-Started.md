@@ -18,14 +18,3 @@
 ### In a browser
 8. In the navigation bar type: `localhost:8000`.
 9. You will see the Gatsby Default Starter page.
-.
-├── node_modules
-├── src
-├── .gitignore
-├── .prettierignore
-├── .prettierrc
-├── gatsby-config.js
-├── LICENSE
-├── package-lock.json
-├── package.json
-└── README.md
