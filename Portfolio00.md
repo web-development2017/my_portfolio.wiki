@@ -42,18 +42,45 @@ export default () => <p>TODO: add project code</p>;
 ```json
 [
     {
-      "title": "My Project",
+      "title": "Portfolio",
       "slug": "project-1",
-      "url": "https://example.com/",
-      "image": "./images/project1.jpg",
-      "description": "I built this to show off my sweet skills!"
+      "githuburl": "https://www.github.com/",
+      "projecturl": "https://www.github.com/",
+      "image": "./images/portfolio.png",
+      "description": "The portfolio that I built with Gatsby JS."
     },
     {
-      "title": "Another Project",
+      "title": "GitHub Clone",
       "slug": "project-2",
-      "url": "https://example.org/",
-      "image": "./images/project2.jpg",
-      "description": "This one is also good."
+      "githuburl": "https://example.org/",
+      "projecturl": "https://www.github.com/",
+      "image": "./images/GitHubClone.png",
+      "description": "A clone of GitHub I built. I used Bootstrap and SASS."
+    },
+    {
+      "title": "Book List React App",
+      "slug": "project-3",
+      "githuburl": "https://examples.org/",
+      "projecturl": "https://www.github.com/",
+      "image": "./images/ReadingList.png",
+      "description": "A reading list web app that uses React and Local Storage."
     }
 ]
 ```
+3. This file contains the data used for the projects.
+4. Create a folder called `images` that will be used to store the images for the projects.
+<pre>
+...
+├── data
+|  |    ├ projects.json
+|  |
+|  ├── images
+|           ├ portfolio.png 
+|           ├ GitHubClone.png
+|           ├ ReadingList.png
+|     
+├── src 
+|      ├── pages
+|               ├ index.js
+...
+</pre>
