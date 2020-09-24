@@ -13,8 +13,8 @@
 6. Install with npm: `npm install gatsby-image gatsby-plugin-manifest gatsby-source-filesystem gatsby-transformer-json gatsby-transformer-sharp gatsby-plugin-sharp`
 
 ### In VS Code
-6. Open the terminal in VS Code and run the Gatsby Server: `gatsby develop`.
+7. Open the terminal in VS Code and run the Gatsby Server: `gatsby develop`.
 
 ### In a browser
-7. In the navigation bar type: `localhost:8000`.
-8. You will see the Gatsby Default Starter page.
+8. In the navigation bar type: `localhost:8000`.
+9. You will see the Gatsby Default Starter page.
